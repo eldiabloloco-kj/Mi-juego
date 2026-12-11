@@ -1,0 +1,8 @@
+{
+  "appId": "com.tuestudio.mijuego",
+  "appName": "Mi Juego",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "http"
+  }
+}
